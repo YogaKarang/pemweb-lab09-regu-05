@@ -7,7 +7,7 @@
 
 | Keterangan | Isian |
 |---|---|
-| Nomor Regu / Kelas | Regu 05 / S1 TI - Pagi / Sore *(coret salah satu)* |
+| Nomor Regu / Kelas | Regu 05 / S1 TI - Pagi |
 | Tautan Repositori Tim | https://github.com/YogaKarang/pemweb-lab09-regu-05 |
 | Anggota 1 (Tech Lead) | I Wayan Yoga Karang Saputra / `YogaKarang` (NIM:42530013) |
 | Anggota 2 (Dev Buku) | Gede Bagus Indra Tanaya / `gusinpng` (NIM:42530034) |
