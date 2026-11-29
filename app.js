@@ -20,3 +20,6 @@ app.get('/', (req, res) => {
 app.listen(PORT, () => {
   console.log(`Server berjalan pada http://localhost:${PORT}`);
 });
+
+const anggotaRoutes = require('./routes/anggotaRoutes'); 
+app.use('/api/anggota', anggotaRoutes);
