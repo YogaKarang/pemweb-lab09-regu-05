@@ -19,6 +19,9 @@ app.get('/', (req, res) => {
 const bukuRoutes = require('./routes/bukuRoutes'); 
 app.use('/api/buku', bukuRoutes);
 
+const anggotaRoutes = require('./routes/anggotaRoutes');
+app.use('/api/anggota', anggotaRoutes);
+
 app.listen(PORT, () => {
   console.log(`Server berjalan pada http://localhost:${PORT}`);
 });
