@@ -9,9 +9,9 @@
 |---|---|
 | Nomor Regu / Kelas | Regu 05 / S1 TI - Pagi |
 | Tautan Repositori Tim | https://github.com/YogaKarang/pemweb-lab09-regu-05 |
-| Anggota 1 (Tech Lead) | I Wayan Yoga Karang Saputra / `YogaKarang` (NIM:42530013) |
-| Anggota 2 (Dev Buku) | Gede Bagus Indra Tanaya / `gusinpng` (NIM:42530034) |
-| Anggota 3 (Dev Anggota) | I Komang Dika Gus Septa / `I-Komang-Dika-Gus-Septa` (NIM:42530015) |
+| Anggota 1 (Tech Lead) | I Wayan Yoga Karang Saputra / `YogaKarang` (NIM: 42530013) |
+| Anggota 2 (Dev Buku) | Gede Bagus Indra Tanaya / `gusinpng` (NIM: 42530034) |
+| Anggota 3 (Dev Anggota) | I Komang Dika Gus Septa / `I-Komang-Dika-Gus-Septa` (NIM: 42530015) |
 
 ## Ringkasan Pekerjaan
 
@@ -21,24 +21,37 @@
 | Modul Buku (`/api/buku`) | Anggota 2 | Cabang `feature/modul-buku`, PR #1 (merged) |
 | Modul Anggota (`/api/anggota`) | Anggota 3 | Cabang `feature/modul-anggota`, PR #4 (merged) |
 | Resolusi merge conflict di `app.js` | Anggota 3 | Komit `fix(merge)` |
-| Tantangan `git revert` | Anggota 1 | Cabang `fix/simulasi-bug` dan `fix/revert-simulasi-bug` |
+| Tantangan `git revert` | Anggota 1 | PR #6 (bug) dan PR #7 (revert) ter-merge |
 
 ## I. Bukti Output Audit Log & Kontribusi Tim
 
-> Catatan: output di bawah diambil setelah PR #4 ter-merge. Perbarui dengan output terbaru setelah tantangan `git revert` selesai agar komit revert ikut tercatat.
+> Catatan: output diambil dari cabang `main` setelah PR #7 (revert) ter-merge dan `git pull origin main` dijalankan.
 
 **`git shortlog -sn --no-merges`**
 
 ```
+     6  YogaKarang
      2  I Komang Dika Gus Septa
-     2  YogaKarang
      1  Gede Bagus Indra Tanaya
 ```
 
 **`git log --oneline --graph --all --decorate`**
 
 ```
-*   da28f21 (HEAD -> main, origin/main, origin/HEAD) Merge pull request #4 from YogaKarang/feature/modul-anggota
+*   a93ba2d (HEAD -> main, origin/main, origin/HEAD) Merge pull request #7 from YogaKarang/fix/revert-simulasi-bug
+|\
+| * 4f32f57 (origin/fix/revert-simulasi-bug, fix/revert-simulasi-bug) Revert "fix(simulasi): tambah bug sengaja untuk latihan revert"
+|/
+*   bac7f37 Merge pull request #6 from YogaKarang/fix/simulasi-bug
+|\
+| * f493050 (origin/fix/simulasi-bug, fix/simulasi-bug) fix(simulasi): tambah bug sengaja untuk latihan revert
+|/
+* d8963c2 docs(lkp): perbarui informasi kelas pada README
+*   4e07d0d Merge pull request #5 from YogaKarang/docs/lkp
+|\
+| * ee103a7 (origin/docs/lkp, docs/lkp) docs(lkp): tambah lembar kerja praktikum
+|/
+*   da28f21 Merge pull request #4 from YogaKarang/feature/modul-anggota
 |\
 | * feda469 fix(merge): gabungkan pendaftaran rute buku dan anggota pada app.js
 | * 7481634 feat(anggota): tambah endpoint direktori anggota pada rute /api/anggota
@@ -92,6 +105,13 @@ git push -u origin fix/revert-simulasi-bug
 ```
 
 Setelah itu PR diajukan ke `main`, di-merge, dan server diuji kembali dengan `node app.js` hingga kembali normal.
+
+| Item | Isian |
+|---|---|
+| Hash komit bermasalah | `f493050` |
+| Hash komit revert | `4f32f57` |
+| Tautan PR bug | https://github.com/YogaKarang/pemweb-lab09-regu-05/pull/6 |
+| Tautan PR revert | https://github.com/YogaKarang/pemweb-lab09-regu-05/pull/7 |
 
 ## III. Rubrik Verifikasi Asisten Laboratorium (Skala 1 - 4)
 
