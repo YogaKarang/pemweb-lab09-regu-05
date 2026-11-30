@@ -7,7 +7,6 @@ app.use(express.json());
 
 // Rute Beranda Utama
 app.get('/', (req, res) => {
-  throw new Error('Simulasi Bug Produksi');
   res.json({
     aplikasi: process.env.APP_NAME || 'Portal Katalog TI',
     status: 'Server Aktif',
@@ -21,7 +20,7 @@ const bukuRoutes = require('./routes/bukuRoutes');
 const anggotaRoutes = require('./routes/anggotaRoutes');
 
 app.use('/api/buku', bukuRoutes);
-app.use('/api/anggota', anggotaRoutes);
+app.use('/api/anggota', anggotaRoutes); 
 
 app.listen(PORT, () => {
   console.log(`Server berjalan pada http://localhost:${PORT}`);
